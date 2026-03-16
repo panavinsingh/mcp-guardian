@@ -1,0 +1,65 @@
+{
+  "name": "mcp-guardian",
+  "version": "1.0.0",
+  "description": "Security scanner, traffic monitor, and dashboard for MCP servers — in one command.",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "mcp-guardian": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc && xcopy src\\dashboard\\public dist\\dashboard\\public\\ /I /Y /Q 2>nul || cp -r src/dashboard/public dist/dashboard/",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "security",
+    "scanner",
+    "ai-agent",
+    "observability",
+    "monitoring",
+    "dashboard",
+    "llm",
+    "anthropic",
+    "openai",
+    "ai-tools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "express": "^4.21.2",
+    "gradient-string": "^3.0.0",
+    "nanoid": "^5.1.0",
+    "ora": "^8.2.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.13.0",
+    "@types/ws": "^8.5.14",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/panavinsingh/mcp-guardian"
+  },
+  "homepage": "https://github.com/panavinsingh/mcp-guardian#readme",
+  "bugs": {
+    "url": "https://github.com/panavinsingh/mcp-guardian/issues"
+  }
+}

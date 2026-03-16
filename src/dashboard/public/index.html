@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCP Guardian — Security Dashboard</title>
+  <meta name="description" content="Security scanner, traffic monitor, and dashboard for MCP servers">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-left">
+        <div class="logo">
+          <span class="logo-icon">🛡️</span>
+          <span class="logo-text">MCP Guardian</span>
+          <span class="logo-badge">v1.0</span>
+        </div>
+      </div>
+      <div class="header-right">
+        <button class="btn btn-ghost" id="rescanBtn">
+          <span class="btn-icon">🔄</span>
+          Re-scan
+        </button>
+        <div class="status-indicator" id="statusIndicator">
+          <span class="status-dot"></span>
+          <span class="status-text">Connected</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+      <!-- Overview Cards -->
+      <section class="overview" id="overview">
+        <div class="stat-card stat-card-grade" id="gradeCard">
+          <div class="stat-grade" id="overallGrade">—</div>
+          <div class="stat-label">Security Grade</div>
+          <div class="stat-score" id="overallScore">
+            <div class="score-bar">
+              <div class="score-fill" id="scoreFill" style="width: 0%"></div>
+            </div>
+            <span class="score-text" id="scoreText">—/100</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="serverCount">0</div>
+          <div class="stat-label">MCP Servers</div>
+          <div class="stat-sub" id="configCount">0 configs</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="toolCount">0</div>
+          <div class="stat-label">Total Tools</div>
+          <div class="stat-sub" id="resourceCount">0 resources</div>
+        </div>
+        <div class="stat-card stat-card-findings">
+          <div class="findings-row">
+            <span class="finding-badge critical" id="criticalCount">0</span>
+            <span class="finding-badge warning" id="warningCount">0</span>
+            <span class="finding-badge info" id="infoCount">0</span>
+          </div>
+          <div class="stat-label">Findings</div>
+          <div class="stat-sub">critical · warning · info</div>
+        </div>
+      </section>
+
+      <!-- Server Grid -->
+      <section class="servers-section">
+        <h2 class="section-title">
+          <span class="section-icon">🖥️</span>
+          Server Security
+        </h2>
+        <div class="servers-grid" id="serversGrid">
+          <!-- Populated by JS -->
+          <div class="empty-state" id="emptyState">
+            <div class="empty-icon">🔍</div>
+            <h3>No MCP Servers Found</h3>
+            <p>Configure MCP servers in Claude Desktop, Cursor, or VS Code to see them here.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Findings Table -->
+      <section class="findings-section" id="findingsSection" style="display: none;">
+        <h2 class="section-title">
+          <span class="section-icon">🔍</span>
+          Security Findings
+        </h2>
+        <div class="findings-table-wrap">
+          <table class="findings-table">
+            <thead>
+              <tr>
+                <th>Severity</th>
+                <th>Rule</th>
+                <th>Server</th>
+                <th>Tool</th>
+                <th>Description</th>
+              </tr>
+            </thead>
+            <tbody id="findingsBody">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Tool Inventory -->
+      <section class="tools-section" id="toolsSection" style="display: none;">
+        <h2 class="section-title">
+          <span class="section-icon">⚡</span>
+          Tool Inventory
+        </h2>
+        <div class="tools-grid" id="toolsGrid">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span>MCP Guardian</span>
+      <a href="https://github.com/panavinsingh/mcp-guardian" target="_blank">GitHub</a>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
