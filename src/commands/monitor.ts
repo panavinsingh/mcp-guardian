@@ -118,7 +118,7 @@ export async function monitorCommand(options: MonitorOptions): Promise<void> {
   );
   console.log(
     chalk.dim('  ℹ  ') +
-    chalk.dim('Configure your MCP client to route through mcp-guardian proxy for full traffic capture.')
+    chalk.dim('Configure your MCP client to route through mcp-overseer proxy for full traffic capture.')
   );
   console.log();
 
@@ -141,7 +141,7 @@ export async function monitorCommand(options: MonitorOptions): Promise<void> {
   console.log(
     chalk.yellow('  ⚡ ') +
     chalk.white('Tip: Use ') +
-    chalk.cyan('mcp-guardian dashboard') +
+    chalk.cyan('mcp-overseer dashboard') +
     chalk.white(' for a visual real-time view')
   );
   console.log();

@@ -9,7 +9,7 @@ labels: bug
 A clear description of what the bug is.
 
 ## Steps to Reproduce
-1. Run `npx mcp-guardian ...`
+1. Run `npx mcp-overseer ...`
 2. ...
 
 ## Expected Behavior
@@ -22,4 +22,4 @@ What actually happened.
 - Node.js version: 
 - OS: 
 - MCP Client: (Claude Desktop / Cursor / VS Code / etc.)
-- mcp-guardian version: 
+- mcp-overseer version: 

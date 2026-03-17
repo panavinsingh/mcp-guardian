@@ -140,12 +140,12 @@ export async function scanCommand(options: ScanOptions): Promise<void> {
   console.log();
   console.log(
     chalk.dim('  💡 Tip: Run ') +
-    chalk.cyan('mcp-guardian monitor') +
+    chalk.cyan('mcp-overseer monitor') +
     chalk.dim(' to watch MCP traffic in real-time')
   );
   console.log(
     chalk.dim('  💡 Tip: Run ') +
-    chalk.cyan('mcp-guardian dashboard') +
+    chalk.cyan('mcp-overseer dashboard') +
     chalk.dim(' for a visual web dashboard')
   );
   console.log();

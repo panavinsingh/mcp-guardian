@@ -1,4 +1,4 @@
-// MCP Guardian Dashboard — Frontend
+// MCP Overseer Dashboard — Frontend
 (function () {
   'use strict';
 

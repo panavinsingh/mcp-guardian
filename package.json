@@ -1,11 +1,11 @@
 {
-  "name": "mcp-guardian",
-  "version": "1.0.0",
+  "name": "mcp-overseer",
+  "version": "1.0.1",
   "description": "Security scanner, traffic monitor, and dashboard for MCP servers — in one command.",
   "type": "module",
   "main": "dist/cli.js",
   "bin": {
-    "mcp-guardian": "dist/cli.js"
+    "mcp-overseer": "dist/cli.js"
   },
   "scripts": {
     "build": "tsc && xcopy src\\dashboard\\public dist\\dashboard\\public\\ /I /Y /Q 2>nul || cp -r src/dashboard/public dist/dashboard/",
@@ -56,10 +56,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/panavinsingh/mcp-guardian"
+    "url": "https://github.com/panavinsingh/mcp-overseer"
   },
-  "homepage": "https://github.com/panavinsingh/mcp-guardian#readme",
+  "homepage": "https://github.com/panavinsingh/mcp-overseer#readme",
   "bugs": {
-    "url": "https://github.com/panavinsingh/mcp-guardian/issues"
+    "url": "https://github.com/panavinsingh/mcp-overseer/issues"
   }
 }

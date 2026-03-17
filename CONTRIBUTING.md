@@ -1,12 +1,12 @@
-# Contributing to MCP Guardian
+# Contributing to MCP Overseer
 
-First off, thank you for considering contributing to MCP Guardian! 🎉
+First off, thank you for considering contributing to MCP Overseer! 🎉
 
 ## How to Contribute
 
 ### Reporting Bugs
 
-1. Check if the bug has already been reported in [Issues](https://github.com/panavinsingh/mcp-guardian/issues)
+1. Check if the bug has already been reported in [Issues](https://github.com/panavinsingh/mcp-overseer/issues)
 2. If not, create a new issue with:
    - Steps to reproduce
    - Expected behavior
@@ -31,8 +31,8 @@ Open a new issue with the `enhancement` label. Describe:
 ### Development Setup
 
 ```bash
-git clone https://github.com/panavinsingh/mcp-guardian.git
-cd mcp-guardian
+git clone https://github.com/panavinsingh/mcp-overseer.git
+cd mcp-overseer
 npm install
 npm run dev scan     # Run scanner in dev mode
 npm run dev dashboard  # Run dashboard in dev mode

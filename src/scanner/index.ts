@@ -151,7 +151,7 @@ export async function scanServer(server: McpServerConfig): Promise<ScanResult> {
       const initResult = await sendJsonRpc(proc, 'initialize', {
         protocolVersion: '2024-11-05',
         capabilities: {},
-        clientInfo: { name: 'mcp-guardian', version: '1.0.0' },
+        clientInfo: { name: 'mcp-overseer', version: '1.0.0' },
       }, requestId++);
 
       result.protocolVersion = initResult?.protocolVersion;

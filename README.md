@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🛡️ MCP Guardian
+# 🛡️ MCP Overseer
 
 **Security scanner, traffic monitor, and dashboard for MCP servers.**
 
-[![npm version](https://img.shields.io/npm/v/mcp-guardian?style=flat-square)](https://www.npmjs.com/package/mcp-guardian)
+[![npm version](https://img.shields.io/npm/v/mcp-overseer?style=flat-square)](https://www.npmjs.com/package/mcp-overseer)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
 
@@ -27,9 +27,9 @@ Most people never audit what's actually exposed. This tool does that for you.
 ## Quick Start
 
 ```bash
-npx mcp-guardian scan
-npx mcp-guardian dashboard
-npx mcp-guardian monitor
+npx mcp-overseer scan
+npx mcp-overseer dashboard
+npx mcp-overseer monitor
 ```
 
 No config needed. Auto-discovers servers from Claude Desktop, Cursor, VS Code, Windsurf, and Cline.
@@ -47,9 +47,9 @@ No config needed. Auto-discovers servers from Claude Desktop, Cursor, VS Code, W
 - **JSON output** — for CI/CD pipelines
 
 ```
-$ npx mcp-guardian scan
+$ npx mcp-overseer scan
 
-  🛡️ MCP Guardian — Overall Security Report
+  🛡️ MCP Overseer — Overall Security Report
   ╔═══════════════════════════════════════════╗
   ║                                           ║
   ║   ██████╗     Overall Grade: D            ║
@@ -69,7 +69,7 @@ $ npx mcp-guardian scan
 ### Web Dashboard
 
 ```bash
-npx mcp-guardian dashboard
+npx mcp-overseer dashboard
 # http://localhost:4173
 ```
 
@@ -78,7 +78,7 @@ Dark UI with server grade cards, findings table, tool inventory with risk tags, 
 ### Traffic Monitor
 
 ```bash
-npx mcp-guardian monitor --server filesystem
+npx mcp-overseer monitor --server filesystem
 ```
 
 Watches MCP traffic in your terminal with color-coded methods and timestamps.
@@ -118,13 +118,13 @@ Watches MCP traffic in your terminal with color-coded methods and timestamps.
 
 ```bash
 # npx (no install)
-npx mcp-guardian scan
+npx mcp-overseer scan
 
 # global
-npm install -g mcp-guardian
+npm install -g mcp-overseer
 
 # dev dependency
-npm install --save-dev mcp-guardian
+npm install --save-dev mcp-overseer
 ```
 
 Requires Node.js 18+.
@@ -145,7 +145,7 @@ Requires Node.js 18+.
 Or pass a custom path:
 
 ```bash
-npx mcp-guardian scan --config /path/to/config.json
+npx mcp-overseer scan --config /path/to/config.json
 ```
 
 ---
@@ -153,7 +153,7 @@ npx mcp-guardian scan --config /path/to/config.json
 ## CI/CD
 
 ```bash
-npx mcp-guardian scan --format json > report.json
+npx mcp-overseer scan --format json > report.json
 ```
 
 ---
@@ -176,8 +176,8 @@ npx mcp-guardian scan --format json > report.json
 ## Contributing
 
 ```bash
-git clone https://github.com/panavinsingh/mcp-guardian.git
-cd mcp-guardian
+git clone https://github.com/panavinsingh/mcp-overseer.git
+cd mcp-overseer
 npm install
 npm run dev scan
 npm run build

@@ -205,7 +205,7 @@ export function renderSummaryReport(results: ServerScanResult[]): string {
     lines.push(`  ${chalk.red.bold('⚠️  Recommendations')}`);
     lines.push(chalk.dim('     • Review all CRITICAL findings immediately'));
     lines.push(chalk.dim('     • Consider restricting tool access with MCP server permissions'));
-    lines.push(chalk.dim('     • Use mcp-guardian monitor to track agent activity'));
+    lines.push(chalk.dim('     • Use mcp-overseer monitor to track agent activity'));
     lines.push('');
   }
 
@@ -216,7 +216,7 @@ export function renderSummaryReport(results: ServerScanResult[]): string {
     margin: { top: 1, bottom: 0, left: 0, right: 0 },
     borderColor: totalColor,
     borderStyle: 'double',
-    title: '🛡️  MCP Guardian — Overall Security Report',
+    title: '🛡️  MCP Overseer — Overall Security Report',
     titleAlignment: 'center',
   });
 }
@@ -235,7 +235,7 @@ export function renderNoServersFound(): string {
     chalk.dim('    • Local project (mcp.json, .mcp.json)'),
     '',
     chalk.white('  To scan a specific config file:'),
-    chalk.cyan('    npx mcp-guardian scan --config /path/to/config.json'),
+    chalk.cyan('    npx mcp-overseer scan --config /path/to/config.json'),
     '',
     chalk.white('  Or create a local ') + chalk.cyan('mcp.json') + chalk.white(' in this directory:'),
     chalk.dim('    {'),

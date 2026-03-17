@@ -21,7 +21,7 @@ export async function dashboardCommand(options: DashboardOptions): Promise<void>
   const port = parseInt(options.port) || 4173;
 
   const spinner = ora({
-    text: chalk.cyan('Starting MCP Guardian Dashboard...'),
+    text: chalk.cyan('Starting MCP Overseer Dashboard...'),
     spinner: 'dots12',
   }).start();
 
@@ -113,7 +113,7 @@ export async function dashboardCommand(options: DashboardOptions): Promise<void>
   });
 
   server.listen(port, () => {
-    spinner.succeed(chalk.green('MCP Guardian Dashboard is running!'));
+    spinner.succeed(chalk.green('MCP Overseer Dashboard is running!'));
     console.log();
     console.log(
       chalk.dim('  ') +

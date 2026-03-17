@@ -32,7 +32,7 @@ function showBanner(): void {
     chalk.dim('  v' + VERSION + '  •  ') +
     chalk.white('MCP server security scanner') +
     chalk.dim('  •  ') +
-    chalk.hex('#00ff87')('github.com/panavinsingh/mcp-guardian')
+    chalk.hex('#00ff87')('github.com/panavinsingh/mcp-overseer')
   );
   console.log();
 }
@@ -40,7 +40,7 @@ function showBanner(): void {
 const program = new Command();
 
 program
-  .name('mcp-guardian')
+  .name('mcp-overseer')
   .description('Security scanner, traffic monitor, and dashboard for MCP servers')
   .version(VERSION)
   .hook('preAction', () => {
